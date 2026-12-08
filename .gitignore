@@ -1,0 +1,15 @@
+.env
+.env.*
+!.env.example
+
+*.pem
+*.key
+id_rsa
+id_ed25519
+
+*.vdi
+*.vbox
+*.vbox-prev
+
+*.log
+.DS_Store
